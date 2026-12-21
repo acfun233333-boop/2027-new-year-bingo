@@ -3,6 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
+    "test": "node --test tests/properties.test.mjs",
+    "bench": "node tests/bench_speed.mjs",
     "indexnow": "node scripts/indexnow.js"
   }
 }
